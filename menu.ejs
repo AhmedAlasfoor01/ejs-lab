@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu</title>
+</head>
+<body>
+    <header>
+        <h1>Full Menu</h1>
+    </header>
+  <header>
+        <h1>Our Menu</h1>
+    </header>
+    
+    <main>
+        <div class="menu-container">
+            <% menu.forEach(item => { %>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <h3><%= item.name %></h3>
+                        <span class="price"><%= item.price %></span>
+                    </div>
+                    <div class="rating">
+                        Rating: <%= item.rating %>/5 ⭐
+                    </div>
+                    <div class="details">
+                        <%= item.details %>
+                    </div>
+                </div>
+            <% }); %>
+        </div>
+    </main>
+</body>
+</html>
